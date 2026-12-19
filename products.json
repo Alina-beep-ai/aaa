@@ -1,0 +1,52 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "Смартфон X Pro",
+            "price": 50000,
+            "description": "Мощный смартфон с отличной камерой",
+            "img": "phone.jpg",
+            "category": "Смартфоны"
+        },
+        {
+            "id": 2,
+            "name": "Ноутбук Y Ultra",
+            "price": 80000,
+            "description": "Тонкий ноутбук для работы и учёбы",
+            "img": "laptop.jpg",
+            "category": "Ноутбуки"
+        },
+        {
+            "id": 3,
+            "name": "Наушники Z Wireless",
+            "price": 15000,
+            "description": "Беспроводные наушники с шумоподавлением",
+            "img": "headphones.jpg",
+            "category": "Аудио"
+        },
+        {
+            "id": 4,
+            "name": "Планшет A Pad",
+            "price": 35000,
+            "description": "Удобный планшет для чтения и работы",
+            "img": "tablet.jpg",
+            "category": "Планшеты"
+        },
+        {
+            "id": 5,
+            "name": "Умные часы S Watch",
+            "price": 25000,
+            "description": "Стильные часы с фитнес-трекером",
+            "img": "watch.jpg",
+            "category": "Гаджеты"
+        },
+        {
+            "id": 6,
+            "name": "Фотоаппарат C Pro",
+            "price": 70000,
+            "description": "Профессиональная камера для съёмки",
+            "img": "camera.jpg",
+            "category": "Фото"
+        }
+    ]
+}
